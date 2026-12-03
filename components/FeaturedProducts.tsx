@@ -48,17 +48,12 @@ export default async function FeaturedProducts() {
       <div className="max-w-[1440px] mx-auto px-6 lg:px-10">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16">
           <div className="max-w-2xl">
-            <div className="section-label mb-4">Essential Supplies</div>
-            <h2 className="mb-4 text-slate-900">Premium quality for every pharmacy</h2>
+            <div className="section-label mb-4">Order online</div>
+            <h2 className="mb-4 text-slate-900">Shop all products</h2>
             <p className="text-slate-600 text-lg">
               We provide the most trusted thermal labels and receipt rolls for Pharmasave
    and independent pharmacy locations across Ontario.
             </p>
-          </div>
-          <div className="hidden md:block">
-            <a href="#contact" className="btn-outline">
-              Custom Orders
-            </a>
           </div>
         </div>
 
@@ -119,12 +114,6 @@ export default async function FeaturedProducts() {
               </div>
             </article>
           ))}
-        </div>
-
-        <div className="md:hidden flex justify-center mt-12">
-          <a href="#contact" className="btn-outline w-full">
-            Custom Orders
-          </a>
         </div>
       </div>
     </section>

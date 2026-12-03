@@ -28,7 +28,7 @@ export default function Header() {
   return (
     <header 
       className={`sticky top-0 z-50 transition-all duration-300 ${
-        scrolled ? "bg-[#3B6FE6] shadow-lg py-2" : "bg-[#3B6FE6] py-4"
+        scrolled ? "bg-white shadow-lg py-2 border-b border-slate-100" : "bg-white py-4 border-b border-slate-100"
       }`}
     >
       <div className="max-w-[1440px] mx-auto px-6 lg:px-10">
@@ -36,17 +36,13 @@ export default function Header() {
           {/* Logo */}
           <Link href="/" className="flex-shrink-0 flex items-center gap-0 group">
             <Image
-              src="/logo-icon.png"
+              src="/logo-pharmabest-supplies.png"
               alt="Pharmabest Supplies"
-              width={80}
-              height={80}
-              className="h-12 lg:h-14 w-auto object-contain"
+              width={1800}
+              height={270}
+              className="h-10 lg:h-12 w-auto object-contain"
               priority
             />
-            <span className="text-white text-[16px] font-black uppercase tracking-tighter leading-[1.3]">
-              Pharmabest<br />
-              <span className="text-blue-400">Supplies</span>
-            </span>
           </Link>
 
           {/* Desktop Nav */}
@@ -55,10 +51,10 @@ export default function Header() {
               <a
                 key={link.href}
                 href={link.href}
-                className="text-white/90 hover:text-white text-[15px] font-semibold transition-colors relative group"
+                className="text-slate-700 hover:text-blue-600 text-[15px] font-semibold transition-colors relative group"
               >
                 {link.label}
-                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-blue-400 transition-all group-hover:w-full" />
+                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-blue-600 transition-all group-hover:w-full" />
               </a>
             ))}
           </nav>
@@ -68,16 +64,16 @@ export default function Header() {
             <div className="flex flex-col items-end gap-0.5">
               <a
                 href="tel:+16474292677"
-                className="flex items-center gap-2 text-white/80 hover:text-white text-xs font-bold transition-colors"
+                className="flex items-center gap-2 text-slate-600 hover:text-blue-600 text-xs font-bold transition-colors"
               >
-                <Phone className="w-3.5 h-3.5 text-blue-400" />
+                <Phone className="w-3.5 h-3.5 text-blue-600" />
                 (647) 429-2677
               </a>
               <a
                 href="mailto:supplies@pharmabest.ca"
-                className="flex items-center gap-2 text-white/80 hover:text-white text-xs font-bold transition-colors"
+                className="flex items-center gap-2 text-slate-600 hover:text-blue-600 text-xs font-bold transition-colors"
               >
-                <Mail className="w-3.5 h-3.5 text-blue-400" />
+                <Mail className="w-3.5 h-3.5 text-blue-600" />
                 Email Us
               </a>
             </div>
@@ -90,7 +86,7 @@ export default function Header() {
           {/* Mobile hamburger */}
           <button
             type="button"
-            className="lg:hidden p-2 text-white hover:bg-white/10 rounded-lg transition-colors"
+            className="lg:hidden p-2 text-slate-900 hover:bg-slate-100 rounded-lg transition-colors"
             onClick={() => setMobileOpen(!mobileOpen)}
             aria-label="Toggle menu"
           >
@@ -101,28 +97,28 @@ export default function Header() {
 
       {/* Mobile nav */}
       {mobileOpen && (
-        <div className="lg:hidden fixed inset-x-0 top-[72px] bottom-0 bg-[#3B6FE6] z-40 border-t border-white/10">
+        <div className="lg:hidden fixed inset-x-0 top-[72px] bottom-0 bg-white z-40 border-t border-slate-100">
           <nav className="flex flex-col p-8 gap-6">
             {navLinks.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
                 onClick={() => setMobileOpen(false)}
-                className="text-white text-2xl font-bold hover:text-blue-400 transition-colors"
+                className="text-slate-900 text-2xl font-bold hover:text-blue-600 transition-colors"
               >
                 {link.label}
               </a>
             ))}
             <div className="pt-8 mt-4 border-t border-white/10 flex flex-col gap-6">
-              <a href="tel:+16474292677" className="flex items-center gap-4 text-white/70 text-lg font-semibold">
-                <div className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center">
-                  <Phone className="w-5 h-5 text-blue-400" />
+              <a href="tel:+16474292677" className="flex items-center gap-4 text-slate-600 text-lg font-semibold">
+                <div className="w-10 h-10 rounded-full bg-blue-50 flex items-center justify-center">
+                  <Phone className="w-5 h-5 text-blue-600" />
                 </div>
                 (647) 429-2677
               </a>
-              <a href="mailto:supplies@pharmabest.ca" className="flex items-center gap-4 text-white/70 text-lg font-semibold">
-                <div className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center">
-                  <Mail className="w-5 h-5 text-blue-400" />
+              <a href="mailto:supplies@pharmabest.ca" className="flex items-center gap-4 text-slate-600 text-lg font-semibold">
+                <div className="w-10 h-10 rounded-full bg-blue-50 flex items-center justify-center">
+                  <Mail className="w-5 h-5 text-blue-600" />
                 </div>
                 supplies@pharmabest.ca
               </a>

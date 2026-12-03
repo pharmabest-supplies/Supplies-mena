@@ -76,16 +76,14 @@ export default function Footer() {
           {/* Column 1: Brand */}
           <div className="lg:col-span-4">
             <Link href="/" className="flex items-center gap-0 mb-6 group">
-              <Image
-                src="/logo-icon.png"
-                alt="Pharmabest Supplies"
-                width={60}
-                height={60}
-                className="h-10 w-auto object-contain"
-              />
-              <span className="text-white text-[16px] font-black uppercase tracking-tighter leading-[1.3]">
-                Pharmabest<br />
-                <span className="text-blue-400">Supplies</span>
+              <span className="inline-block rounded-2xl bg-white px-4 py-3">
+                <Image
+                  src="/logo-pharmabest-supplies.png"
+                  alt="Pharmabest Supplies"
+                  width={1800}
+                  height={270}
+                  className="h-10 w-auto object-contain"
+                />
               </span>
             </Link>
             <p className="text-slate-400 text-sm leading-relaxed max-w-sm mb-8">

@@ -1,101 +1,109 @@
-import { TrendingDown, Recycle, DollarSign, Printer, ArrowRight } from "lucide-react";
+const rows = [
+  { name: "Paper", note: "Laser label sheet vs thermal label + receipt", laser: "5.7¢", thermal: "3.7¢", save: "2.0¢" },
+  { name: "Toner (ink)", note: "Thermal prints with heat, no ink or toner", laser: "3.4¢", thermal: "0¢", save: "3.4¢" },
+  { name: "Maintenance & spare parts", note: "Imaging unit, fuser kit, rollers", laser: "0.4¢", thermal: "0¢", save: "0.4¢" },
+];
 
-const points = [
-  {
-    title: "Cut Printing Costs by ~40% Per Year",
-    description:
-      "Switching from laser to thermal printing reduces annual printing expenses by approximately 40%, saving pharmacies thousands of dollars every year.",
-    icon: <TrendingDown className="w-6 h-6" />,
-  },
-  {
-    title: "No Diffusers. No Ink. No Waste.",
-    description:
-      "Thermal printing eliminates the ongoing costs that make laser expensive — no diffuser replacements, no ink cartridges, and no wasted label sheets. Print only what you need, every time.",
-    icon: <Recycle className="w-6 h-6" />,
-  },
-  {
-    title: "A Fraction of the Cost of Laser",
-    description:
-      "Laser printers cost thousands of dollars to buy and even more to maintain. Thermal printers are proven reliable, far cheaper to acquire, and significantly cheaper to run over their lifetime.",
-    icon: <DollarSign className="w-6 h-6" />,
-  },
-  {
-    title: "Print Only What You Need",
-    description:
-      "Thermal printing produces labels on demand with zero waste — one prescription, one label. No partial sheets, no discarded stock.",
-    icon: <Printer className="w-6 h-6" />,
-  },
+const years = [
+  { rx: 100, laser: "$2.9k", thermal: "$1.1k", save: "$1.8k", lh: 29, th: 11 },
+  { rx: 200, laser: "$5.7k", thermal: "$2.2k", save: "$3.5k", lh: 57, th: 22 },
+  { rx: 300, laser: "$8.6k", thermal: "$3.3k", save: "$5.3k", lh: 86, th: 33 },
+  { rx: 400, laser: "$11.5k", thermal: "$4.4k", save: "$7.1k", lh: 115, th: 44 },
 ];
 
 export default function WhyThermal() {
   return (
-    <section id="why-thermal" className="bg-white py-24 lg:py-32">
+    <section id="why-thermal" className="bg-slate-50 py-24 lg:py-32">
       <div className="max-w-[1440px] mx-auto px-6 lg:px-10">
-        <div className="max-w-2xl mb-16">
-          <div className="section-label mb-4">Thermal vs. Laser</div>
-          <h2 className="mb-4 text-slate-900">Why Thermal Printing</h2>
-          <p className="text-slate-600 text-lg leading-relaxed">
-            A smarter, leaner print setup for today&apos;s pharmacy — lower costs, less waste,
-            and dependable performance on every prescription.
+        <div className="max-w-3xl mb-12">
+          <div className="section-label mb-4">For pharmacies printing prescription labels</div>
+          <h2 className="mb-4 text-slate-900">Still printing labels on laser?</h2>
+          <p className="text-slate-600 text-xl leading-relaxed">
+            Thermal cuts your cost per prescription by <b className="text-slate-900">62%</b>: no toner,
+            no laser parts, and cheaper paper.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
-          {points.map((p, i) => (
-            <article
-              key={p.title}
-              className="relative bg-slate-50 rounded-[32px] p-8 lg:p-10 border border-slate-100 hover:border-blue-200 hover:shadow-xl hover:shadow-blue-900/5 transition-all duration-300 group"
-            >
-              <div className="absolute top-8 right-8 text-[11px] font-black text-blue-600/40 tracking-widest">
-                0{i + 1}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+          <div className="rounded-[28px] bg-slate-200/70 p-8 lg:p-10">
+            <div className="text-[14px] font-extrabold uppercase tracking-widest text-slate-500">Laser</div>
+            <div className="text-7xl lg:text-8xl font-extrabold text-slate-500 leading-none my-3">9.6¢</div>
+            <div className="text-slate-500 text-lg">per prescription: paper, toner and parts</div>
+          </div>
+          <div className="rounded-[28px] bg-blue-600 text-white p-8 lg:p-10">
+            <div className="text-[14px] font-extrabold uppercase tracking-widest">Thermal</div>
+            <div className="text-7xl lg:text-8xl font-extrabold leading-none my-3">3.7¢</div>
+            <div className="text-lg">per prescription: label and receipt. You save 5.9¢</div>
+          </div>
+        </div>
+
+        <div className="rounded-[28px] bg-white border-2 border-blue-600 px-6 lg:px-10 py-4 mb-16 overflow-x-auto">
+          <table className="w-full min-w-[560px] text-left">
+            <thead>
+              <tr className="text-[12px] font-bold uppercase tracking-widest text-slate-500">
+                <th className="py-4 pr-4 font-bold">Where the saving comes from, per prescription</th>
+                <th className="py-4 px-4 text-right font-bold">Laser</th>
+                <th className="py-4 px-4 text-right font-bold">Thermal</th>
+                <th className="py-4 pl-4 text-right font-bold">You save</th>
+              </tr>
+            </thead>
+            <tbody className="text-xl font-semibold">
+              {rows.map((r) => (
+                <tr key={r.name} className="border-t border-slate-200">
+                  <td className="py-5 pr-4">
+                    <div className="font-bold text-slate-900">{r.name}</div>
+                    <div className="text-sm font-medium text-slate-500">{r.note}</div>
+                  </td>
+                  <td className="py-5 px-4 text-right text-slate-500">{r.laser}</td>
+                  <td className="py-5 px-4 text-right text-blue-600">{r.thermal}</td>
+                  <td className="py-5 pl-4 text-right font-extrabold text-green-700">{r.save}</td>
+                </tr>
+              ))}
+              <tr className="border-t-2 border-slate-900 text-2xl font-extrabold">
+                <td className="py-5 pr-4 text-slate-900">Total per prescription</td>
+                <td className="py-5 px-4 text-right text-slate-500">9.6¢</td>
+                <td className="py-5 px-4 text-right text-blue-600">3.7¢</td>
+                <td className="py-5 pl-4 text-right text-green-700">5.9¢</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 className="text-3xl font-extrabold text-slate-900 mb-2">What your pharmacy spends in a year</h3>
+        <div className="flex gap-6 text-sm text-slate-500 mb-8">
+          <span><span className="text-slate-400">■</span> Laser (paper, toner, parts)</span>
+          <span><span className="text-blue-600">■</span> Thermal</span>
+        </div>
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 border-b-4 border-slate-900 items-end pb-0">
+          {years.map((y) => (
+            <div key={y.rx} className="flex items-end justify-center gap-3">
+              <div className="flex flex-col items-center gap-1">
+                <span className="text-sm font-bold text-slate-500">{y.laser}</span>
+                <div className="w-11 rounded-t-md bg-slate-400" style={{ height: y.lh * 1.4 }} />
               </div>
-              <div className="w-14 h-14 rounded-2xl bg-blue-600 text-white flex items-center justify-center mb-8 group-hover:scale-110 transition-transform duration-300 shadow-lg shadow-blue-600/20">
-                {p.icon}
+              <div className="flex flex-col items-center gap-1">
+                <span className="text-sm font-bold text-blue-600">{y.thermal}</span>
+                <div className="w-11 rounded-t-md bg-blue-600" style={{ height: y.th * 1.4 }} />
               </div>
-              <h3 className="text-xl lg:text-2xl font-black text-slate-900 mb-4 leading-tight">
-                {p.title}
-              </h3>
-              <p className="text-slate-600 text-base leading-relaxed">
-                {p.description}
-              </p>
-            </article>
+            </div>
+          ))}
+        </div>
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center mt-4 mb-8">
+          {years.map((y) => (
+            <div key={y.rx}>
+              <div className="text-xl font-bold text-slate-900">{y.rx} Rx/day</div>
+              <div className="text-xl font-extrabold text-green-700">save {y.save}/yr</div>
+            </div>
           ))}
         </div>
 
-        <div className="relative rounded-[40px] overflow-hidden bg-gradient-to-br from-[#3B6FE6] to-blue-700 text-white p-10 lg:p-14">
-          <div className="absolute top-0 right-0 w-[50%] h-[50%] bg-blue-400/20 blur-[120px] rounded-full -translate-y-1/4 translate-x-1/4" />
-          <div className="relative flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
-            <div className="max-w-2xl">
-              <div className="text-[11px] font-black uppercase tracking-widest text-blue-200 mb-4">
-                Make the switch
-              </div>
-              <h3 className="!text-white text-2xl lg:text-3xl font-black leading-tight mb-3">
-                Still using laser? Switch to thermal.
-              </h3>
-              <p className="text-white/90 text-lg leading-relaxed">
-                Save your business. Save on expenses.{" "}
-                <span className="font-bold text-white">
-                  Get a free thermal printer with minimum order — order today.
-                </span>
-              </p>
-            </div>
-            <div className="flex flex-wrap gap-3 shrink-0">
-              <a
-                href="#custom"
-                className="inline-flex items-center gap-2 px-6 py-4 rounded-full bg-white text-blue-700 font-black text-[14px] uppercase tracking-wider hover:bg-blue-50 transition-all transform hover:scale-105 active:scale-95 shadow-xl"
-              >
-                Get a Quote
-                <ArrowRight className="w-4 h-4" />
-              </a>
-              <a
-                href="#products"
-                className="inline-flex items-center gap-2 px-6 py-4 rounded-full bg-white/10 text-white font-black text-[14px] uppercase tracking-wider hover:bg-white/20 transition-all border border-white/20"
-              >
-                Shop Printers
-              </a>
-            </div>
-          </div>
-        </div>
+        <p className="text-[13px] leading-relaxed text-slate-500 max-w-5xl">
+          1 laser sheet vs 1 thermal label + 1 receipt per prescription, 300 days a year. Laser sheet:
+          $57.07 per 1,000 (national pharmacy wholesaler). Lexmark MS621 supplies at rated 5% coverage:
+          toner $688.04 / 20,000 pages, imaging unit $139.99 / 60,000, fuser kit $368.16 / 200,000.
+          Thermal at Pharmabest regular prices ($233.58 labels, $206 receipts per 12,000). Jams, wasted
+          sheets and service calls not counted. CAD before tax, November 2026.
+        </p>
       </div>
     </section>
   );

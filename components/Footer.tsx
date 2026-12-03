@@ -24,7 +24,7 @@ const supportLinks = [
   { label: "Shipping Policy", href: "/shipping-policy" },
   { label: "Refunds & Returns", href: "/refunds-and-returns" },
   { label: "Support & Printer Drivers", href: "/support" },
-  { label: "Request a Quote", href: "/#custom" },
+  { label: "Request a Quote", href: "/#contact" },
   { label: "Contact Us", href: "/#contact" },
 ];
 

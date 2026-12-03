@@ -130,14 +130,14 @@ export default function SupportPage() {
               icon={<Sparkles className="w-6 h-6" />}
               title="Custom Orders"
               description="Branded labels and receipts built to your specs."
-              href="/#custom"
+              href="/#contact"
               cta="Design Yours"
             />
             <ResourceCard
               icon={<FileText className="w-6 h-6" />}
               title="Request a Quote"
               description="Volume pricing for high-quantity orders."
-              href="/#custom"
+              href="/#contact"
               cta="Get a Quote"
             />
           </div>

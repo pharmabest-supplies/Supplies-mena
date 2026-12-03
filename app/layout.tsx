@@ -15,7 +15,7 @@ const plusJakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   title: "Pharmabest Supplies | Pharmacy Thermal Labels, Receipts & Printers — Ontario",
   description:
-    "Pharmabest Supplies provides high-quality thermal labels, receipt rolls, thermal printers, and accessories to pharmacies across Ontario. Best price guaranteed, fast shipping, free tech support.",
+    "Pharmabest Supplies provides high-quality thermal labels, receipt rolls, thermal printers, and accessories to pharmacies across Ontario. Volume pricing, free GTA shipping, and orders shipped within 24 hours.",
   keywords: [
     "pharmacy supplies",
     "thermal labels",

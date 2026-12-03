@@ -56,7 +56,7 @@ export default async function FeaturedProducts() {
             </p>
           </div>
           <div className="hidden md:block">
-            <a href="#custom" className="btn-outline">
+            <a href="#contact" className="btn-outline">
               Custom Orders
             </a>
           </div>
@@ -122,7 +122,7 @@ export default async function FeaturedProducts() {
         </div>
 
         <div className="md:hidden flex justify-center mt-12">
-          <a href="#custom" className="btn-outline w-full">
+          <a href="#contact" className="btn-outline w-full">
             Custom Orders
           </a>
         </div>

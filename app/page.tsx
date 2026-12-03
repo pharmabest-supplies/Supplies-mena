@@ -1,11 +1,9 @@
 import Hero from "@/components/Hero";
 import BenefitsMarquee from "@/components/BenefitsMarquee";
-import TrustLogoBar from "@/components/TrustLogoBar";
-import FeaturedProducts from "@/components/FeaturedProducts";
-import WhyUs from "@/components/WhyUs";
+import PriceCards from "@/components/PriceCards";
 import WhyThermal from "@/components/WhyThermal";
-import Testimonials from "@/components/Testimonials";
-import CustomOrder from "@/components/CustomOrder";
+import WhyUs from "@/components/WhyUs";
+import FeaturedProducts from "@/components/FeaturedProducts";
 import Contact from "@/components/Contact";
 
 export default function Page() {
@@ -13,12 +11,10 @@ export default function Page() {
     <>
       <Hero />
       <BenefitsMarquee />
-      <TrustLogoBar />
-      <WhyUs />
+      <PriceCards />
       <WhyThermal />
+      <WhyUs />
       <FeaturedProducts />
-      <CustomOrder />
-      <Testimonials />
       <Contact />
     </>
   );

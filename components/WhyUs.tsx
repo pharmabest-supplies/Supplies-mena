@@ -2,35 +2,35 @@ import { Package, ShieldCheck, Zap, Scissors } from "lucide-react";
 
 const features = [
   {
-    title: "Easy-Remove Labels",
+    title: "Free GTA Shipping",
     description:
-      "Our thermal labels peel cleanly with no residue — designed specifically for prescription bottles and pharmacy packaging.",
-    icon: <Scissors className="w-6 h-6" />,
+      "Outside the GTA you pay only the carrier's rate, nothing added.",
+    icon: <Zap className="w-6 h-6" />,
   },
   {
-    title: "Wholesale & Custom Orders",
+    title: "Ships Within 24 Hours",
     description:
-      "Volume pricing for high-quantity orders, plus fully custom-branded labels and receipts built to your specifications.",
+      "Most orders ship within 24 hours and arrive in about 48 hours across Ontario.",
     icon: <Package className="w-6 h-6" />,
   },
   {
-    title: "Highest Quality Products",
+    title: "Easy-Remove Labels",
     description:
-      "Premium-grade pharmacy supplies, selected for consistent quality and dependable everyday performance.",
-    icon: <ShieldCheck className="w-6 h-6" />,
+      "Our thermal labels peel cleanly with no residue, designed for prescription bottles and pharmacy packaging.",
+    icon: <Scissors className="w-6 h-6" />,
   },
   {
-    title: "Fast Delivery Ontario-Wide",
+    title: "Local Supplier",
     description:
-      "Most orders ship within 24 hours and arrive in 48 hours. Serving independent pharmacies and multi-location chains across Ontario.",
-    icon: <Zap className="w-6 h-6" />,
+      "Shipped from Toronto, with a real person to call when you need us.",
+    icon: <ShieldCheck className="w-6 h-6" />,
   },
 ];
 
 const stats = [
-  { value: "100+", label: "Ontario pharmacies trust Pharmabest Supplies" },
+  { value: "1.75¢", label: "Per Rx label, box of 12,000" },
   { value: "24h", label: "Most orders ship within 24 hours" },
-  { value: "20%", label: "More product per box than competitors" },
+  { value: "62%", label: "Lower cost per prescription than laser" },
 ];
 
 export default function WhyUs() {

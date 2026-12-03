@@ -1,11 +1,10 @@
 const benefits = [
-  "Best Prices Guaranteed",
-  "Free Lifetime Tech Support",
-  "Expedited Ontario Delivery",
-  "20% More Product Per Box",
-  "Expert Custom Branding",
-  "Free Printer Program",
-  "Trusted by Pharmacists",
+  "Free GTA Shipping",
+  "Ships Within 24 Hours",
+  "Volume Pricing",
+  "Local Toronto Supplier",
+  "Labels Under 2¢ Each",
+  "Real People On The Phone",
 ];
 
 export default function BenefitsMarquee() {
@@ -19,7 +18,7 @@ export default function BenefitsMarquee() {
             key={i}
             className="flex items-center gap-10 px-10 text-[13px] font-black uppercase tracking-[0.2em] whitespace-nowrap"
           >
-            <span className="opacity-80 group-hover:opacity-100 transition-opacity">{b}</span>
+            <span className="opacity-80">{b}</span>
             <div className="w-2 h-2 rounded-full bg-blue-500 shadow-[0_0_10px_rgba(59,130,246,0.5)]" />
           </div>
         ))}

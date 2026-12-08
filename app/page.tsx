@@ -10,6 +10,9 @@ export default function Page() {
   return (
     <>
       <Hero />
+      <div className="xmas-block xmas-banner">
+        Merry Christmas &amp; Happy New Year from the <span>Pharmabest Supplies</span> team
+      </div>
       <BenefitsMarquee />
       <PriceCards />
       <WhyThermal />

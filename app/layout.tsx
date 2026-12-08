@@ -5,6 +5,10 @@ import AnnouncementBar from "@/components/AnnouncementBar";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import "../styles/globals.css";
+import "../styles/christmas.css";
+
+// Seasonal theme. Set NEXT_PUBLIC_SEASON="" to turn it off.
+const SEASON = process.env.NEXT_PUBLIC_SEASON ?? "christmas";
 
 const plusJakarta = Plus_Jakarta_Sans({
   variable: "--font-plus-jakarta",
@@ -34,11 +38,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${plusJakarta.variable} h-full antialiased`}>
+    <html lang="en" data-theme={SEASON || undefined} className={`${plusJakarta.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col bg-white text-[#202324]">
         <AnnouncementBar />
         <Header />
-        <main className="flex-1">{children}</main>
+        <main className="flex-1">
+          <div className="xmas-only xmas-garland" aria-hidden="true" />
+          {children}
+        </main>
         <Footer />
         <Toaster position="top-center" richColors />
       </body>
